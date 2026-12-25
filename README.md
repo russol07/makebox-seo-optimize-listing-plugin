@@ -7,12 +7,15 @@ Improve the search content of an Etsy listing, one clear step at a time. Paste a
 - **Check a listing.** See what to fix first and why, before anything is rewritten.
 - **Write the title and 13 tags.** Each keyword comes with its source, or is marked as not measured.
 - **Improve the description.** Sizes, materials, care and delivery details stay in the text.
+- **Optimize many listings.** A group at once, with before and after for each.
+- **Set category and attributes.** The most exact category and the details buyers filter by.
 
 ## Try it
 
 - "Check the SEO of this Etsy listing and tell me what to fix first."
 - "Write a new title and 13 tags for this listing. Show the keyword data you used."
 - "Rewrite this description for Etsy search. Keep every size and care detail."
+- "Optimize the titles and tags of my five candle listings."
 
 ## The window in the chat
 
@@ -20,9 +23,9 @@ Your title and tags now and suggested, with the search figure for each tag. It a
 
 ## What it changes
 
-Checks and drafts change nothing on Etsy. After you approve the exact text, Claude can send the title, tags or description to that one Etsy listing and then reads it back.
+Checks and drafts change nothing on Etsy. After you approve the exact text, Claude can send the title, tags or description to that one Etsy listing and then reads it back. After a separate approval it can also change the category and attributes, or send a whole group.
 
-The plugin connects to the MakeBox server at `https://mcp.makebox.ai/mcp`. That server also has tools that create, publish and delete listings, change shop settings, work with orders and use your MakeBox AI allowance. The three skills in this plugin do not use them. Claude can use them only if you ask for that work.
+The plugin connects to the MakeBox server at `https://mcp.makebox.ai/mcp`. That server also has tools this plugin does not use, such as creating and deleting listings, changing shop settings and working with orders. Claude can use them only if you ask for that work. Optimizing many listings in the background uses your MakeBox AI allowance, after Claude shows you the cost.
 
 ## What you need
 

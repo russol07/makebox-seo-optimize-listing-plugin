@@ -6,4 +6,4 @@
 4. Read the listing back once. Say it is saved only when the text matches.
 5. If the result is unclear, say so and read again. Do not send a second time by yourself.
 
-Never change price, stock, photos, category, delivery or listing state here. Never publish a draft here.
+Never change price, stock, photos, delivery or listing state here. Category and attributes change only through [category and attributes](../skills/category-and-attributes/SKILL.md). Never publish a draft here.

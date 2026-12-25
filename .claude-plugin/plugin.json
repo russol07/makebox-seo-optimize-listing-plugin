@@ -1,9 +1,13 @@
 {
   "name": "makebox-seo-optimize-listing",
   "displayName": "SEO Optimize Listing for Etsy",
-  "version": "0.1.0",
-  "description": "Optimize an Etsy listing for search: check its SEO, write a clear title and 13 tags from keyword data, and improve the description. Paste a listing, or sign in to MakeBox to work with your shop. You approve every change.",
-  "author": { "name": "MakeBox AI", "email": "sales@makebox.ai", "url": "https://makebox.ai" },
+  "version": "0.2.0",
+  "description": "Optimize an Etsy listing for search: check its SEO, write a clear title and 13 tags from keyword data, improve the description, and set the right category and attributes. Do one listing or a whole group. You approve every change.",
+  "author": {
+    "name": "MakeBox AI",
+    "email": "sales@makebox.ai",
+    "url": "https://makebox.ai"
+  },
   "homepage": "https://makebox.ai/etsy-mcp",
   "repository": "https://github.com/russol07/makebox-seo-optimize-listing-plugin",
   "license": "LicenseRef-MakeBox-Proprietary",
@@ -11,5 +15,17 @@
   "privacyPolicyUrl": "https://makebox.ai/privacy",
   "termsOfServiceUrl": "https://makebox.ai/terms",
   "supportUrl": "https://makebox.ai/contact",
-  "keywords": ["etsy seo", "optimize etsy listing", "etsy listing seo", "etsy listing optimizer", "etsy tags", "etsy keywords", "etsy title", "etsy description", "makebox"]
+  "keywords": [
+    "etsy seo",
+    "optimize etsy listing",
+    "etsy listing seo",
+    "etsy listing optimizer",
+    "etsy tags",
+    "etsy keywords",
+    "etsy title",
+    "etsy description",
+    "bulk etsy seo",
+    "etsy attributes",
+    "makebox"
+  ]
 }
