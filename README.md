@@ -24,7 +24,7 @@ The plugin connects to the MakeBox server at `https://mcp.makebox.ai/mcp`. That 
 
 A pasted listing is enough for a check and a draft. Keyword data needs a MakeBox account. With an account, Claude can also read an active listing by its Etsy link. Drafts, your listing list and any change need your Etsy shop connected in MakeBox.
 
-Sign in once: in Claude open Customize, Connectors, MakeBox, Connect. In Claude Code use `/mcp`, choose `makebox`, then Authenticate. Your account page shows your plan and limits: https://app.makebox.ai/account
+Sign in once: in Claude open Customize, Connectors, MakeBox, Connect. In Claude Code use `/mcp`, choose `makebox`, then Authenticate. MakeBox has a free allowance and paid plans. Your account page shows your plan and limits: https://app.makebox.ai/account
 
 This plugin is part of the MakeBox app and uses the same account as the MakeBox for Etsy plugin. Install MakeBox for Etsy instead if you also want orders, delivery settings and new listings. You do not need both for listing SEO.
 
