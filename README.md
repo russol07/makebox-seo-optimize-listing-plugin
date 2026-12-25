@@ -1,0 +1,41 @@
+# SEO Optimize Listing for Etsy
+
+Improve the search content of an Etsy listing, one clear step at a time. Paste a listing, or sign in to MakeBox to work with your connected shop.
+
+## What you can do
+
+- **Check a listing.** See what to fix first and why, before anything is rewritten.
+- **Write the title and 13 tags.** Each keyword comes with its source, or is marked as not measured.
+- **Improve the description.** Sizes, materials, care and delivery details stay in the text.
+
+## Try it
+
+- "Check the SEO of this Etsy listing and tell me what to fix first."
+- "Write a new title and 13 tags for this listing. Show the keyword data you used."
+- "Rewrite this description for Etsy search. Keep every size and care detail."
+
+## What it changes
+
+Checks and drafts change nothing on Etsy. After you approve the exact text, Claude can send the title, tags or description to that one Etsy listing and then reads it back.
+
+The plugin connects to the MakeBox server at `https://mcp.makebox.ai/mcp`. That server also has tools that create, publish and delete listings, change shop settings, work with orders and use your MakeBox AI allowance. The three skills in this plugin do not use them. Claude can use them only if you ask for that work.
+
+## What you need
+
+A pasted listing is enough for a check and a draft. Keyword data needs a MakeBox account. With an account, Claude can also read an active listing by its Etsy link. Drafts, your listing list and any change need your Etsy shop connected in MakeBox.
+
+Sign in once: in Claude open Customize, Connectors, MakeBox, Connect. In Claude Code use `/mcp`, choose `makebox`, then Authenticate. Your account page shows your plan and limits: https://app.makebox.ai/account
+
+This plugin is part of the MakeBox app and uses the same account as the MakeBox for Etsy plugin. Install MakeBox for Etsy instead if you also want orders, delivery settings and new listings. You do not need both for listing SEO.
+
+## Data
+
+Claude sends MakeBox the request it needs: a listing ID, the keywords to look up, or the text you approved. MakeBox reads and updates Etsy with the permission you gave when you connected your shop. When it reads or updates a listing from your connected shop, it also keeps a copy in your MakeBox account. The plugin contains no scripts, hooks or keys. See the [privacy policy](https://makebox.ai/privacy) and [terms](https://makebox.ai/terms).
+
+## Good to know
+
+Keyword figures are estimates. Search placement, views and sales are not guaranteed.
+
+Help: https://makebox.ai/contact
+
+The term 'Etsy' is a trademark of Etsy, Inc. This application uses the Etsy API but is not endorsed or certified by Etsy, Inc.
