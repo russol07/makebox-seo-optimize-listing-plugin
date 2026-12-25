@@ -37,4 +37,6 @@ Not signed in: choose phrases by meaning and say they are not measured. Never wr
 3. One or two sentences on what changed and what was removed on purpose.
 4. Questions about missing facts, at most three.
 
+Then show the result in [the window](../../references/window.md) if this app can.
+
 If signed in and the listing is on Etsy, ask whether to send exactly this title and these tags, then follow [sending approved text](../../references/save-to-etsy.md). Do not call `optimize_listing` or bulk SEO: you write the text here, and those tools use the seller's MakeBox AI allowance. Use them only if the seller asks for them by name: say first that they use the allowance, treat the result as a draft, and send it only through the approval steps above.

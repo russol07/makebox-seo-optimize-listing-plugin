@@ -25,5 +25,5 @@ All sellers share one daily Etsy allowance.
 
 - Read one listing once and reuse the answer for the whole conversation.
 - For several listings use the copy saved in MakeBox: `list_listings` with `live: false`. Say that it is the saved copy and may be older than Etsy.
-- `list_listings` returns two numbers. Tools whose name starts with `etsy_` need `etsy_listing_id`. The plain `id` is the MakeBox number. No `etsy_listing_id` means the listing is not on Etsy yet.
+- With `live: false`, `list_listings` returns two numbers. Tools whose name starts with `etsy_` need `etsy_listing_id`. The plain `id` is the MakeBox number. No `etsy_listing_id` means the listing is not on Etsy yet.
 - Do not open other sellers' shops or listings one by one. Keyword data comes from `search_keywords` and `check_keywords`, which read the MakeBox keyword base.

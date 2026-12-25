@@ -21,6 +21,8 @@ A short honest title is better than a long one filled with guesses. Do not pad t
 
 Use only what the seller wrote, what the listing says or what is plainly visible in a photo they sent. Leave out and ask about anything else: material, size, origin, safety, waterproof, hypoallergenic, dishwasher safe, delivery time.
 
+A claim the seller asks for because buyers like it (waterproof, hypoallergenic, tarnish free, food safe, non-toxic) is not a fact yet. Leave it out of the text, say so in one line, and add it once they confirm that they tested it or that the supplier states it.
+
 Two facts that disagree: show both and ask. Do not choose one.
 
 ## Brands

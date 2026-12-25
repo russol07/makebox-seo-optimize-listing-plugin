@@ -1,0 +1,245 @@
+<!doctype html> <meta charset="utf-8" /><meta
+  name="viewport"
+  content="width=device-width,initial-scale=1"
+/><title>Listing SEO</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --a: #c2184b;
+    --bg: light-dark(#fff, #1c1c1b);
+    --ink: light-dark(#1a1917, #f2f1ee);
+    --mute: light-dark(#66635d, #b3b0a9);
+    --line: light-dark(#e3e0d9, #3b3a38);
+    --soft: light-dark(#f7f6f3, #282726);
+    --d: light-dark(#c2184b, #f0688f);
+  }
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    padding: 16px;
+    background: var(--bg);
+    color: var(--ink);
+    font:
+      15px/1.5 system-ui,
+      sans-serif;
+  }
+  main {
+    max-width: 760px;
+    margin: auto;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px;
+  }
+  h1 {
+    font-size: 19px;
+    line-height: 1.3;
+    margin: 0 0 4px;
+  }
+  p {
+    margin: 0;
+  }
+  .m {
+    color: var(--mute);
+    font-size: 14px;
+  }
+  .r {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+  }
+  button {
+    font:
+      600 15px system-ui,
+      sans-serif;
+    min-height: 44px;
+    padding: 0 16px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: none;
+    color: inherit;
+    cursor: pointer;
+  }
+  button.go {
+    background: var(--ink);
+    color: var(--bg);
+    border-color: var(--ink);
+  }
+  button[aria-pressed="true"] {
+    border-color: var(--d);
+    box-shadow: inset 0 0 0 1px var(--d);
+  }
+  button:focus-visible,
+  input:focus-visible {
+    outline: 3px solid var(--d);
+    outline-offset: 2px;
+  }
+  .t {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 4px 9px;
+    font-size: 14px;
+  }
+  .t b {
+    font-weight: 500;
+    color: var(--mute);
+    font-size: 12px;
+    margin-left: 6px;
+  }
+  textarea {
+    width: 100%;
+    min-height: 90px;
+    margin-top: 12px;
+    padding: 10px;
+    font:
+      14px/1.5 system-ui,
+      sans-serif;
+    color: inherit;
+    background: var(--soft);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+  }
+  .box {
+    background: var(--soft);
+    border-radius: 10px;
+    padding: 14px;
+    margin-top: 12px;
+  }
+  .box h1 {
+    margin: 0;
+  }
+</style>
+<main>
+  <p class="m" id="h"></p>
+  <div class="r" id="sw"></div>
+  <div class="box">
+    <h1 id="ti"></h1>
+    <p class="m" id="len"></p>
+  </div>
+  <div class="r" id="tags"></div>
+  <p class="m" id="cnt" style="margin-top: 10px"></p>
+  <div class="r" id="act"></div>
+  <p class="m" id="say" role="status" style="margin-top: 10px"></p>
+</main>
+<script>
+  {
+    const D = /*DATA*/ {
+      "now": {
+        "title": "Mug handmade nice gift",
+        "tags": [
+          {
+            "t": "mug",
+            "s": null
+          },
+          {
+            "t": "gift",
+            "s": null
+          }
+        ]
+      },
+      "new": {
+        "title": "Speckled Stoneware Mug, Wheel Thrown, 12 oz",
+        "tags": [
+          {
+            "t": "stoneware mug",
+            "s": 397
+          },
+          {
+            "t": "wheel thrown mug",
+            "s": 2
+          },
+          {
+            "t": "12 oz coffee mug",
+            "s": null
+          }
+        ]
+      },
+      "labels": {
+        "note": "Nothing in your shop changes until you confirm in the chat.",
+        "sent": "Your choice is in the message box. Send it to continue.",
+        "copied": "Copied. Paste it into the chat.",
+        "copyThis": "Copy this text into the chat.",
+        "heading": "New title and tags",
+        "now": "Now",
+        "new": "Suggested",
+        "figure": "searches a month, MakeBox estimate",
+        "none": "– means not measured",
+        "use": "Use this title and these tags",
+        "copyTitle": "Copy title",
+        "copyTags": "Copy tags"
+      }
+    } /*END*/;
+    const $ = (s) => document.querySelector(s),
+      el = (t, c, x) => {
+        const e = document.createElement(t);
+        if (c) e.className = c;
+        if (x != null) e.textContent = x;
+        return e;
+      },
+      n = (v) => (v == null ? "–" : Number(v).toLocaleString());
+    const send = async (t, only) => {
+      const s = $("#say");
+      if (!only && typeof sendPrompt === "function") {
+        sendPrompt(t);
+        s.textContent = D.labels.sent;
+        return;
+      }
+      try {
+        await navigator.clipboard.writeText(t);
+        s.textContent = D.labels.copied;
+      } catch {
+        let a = $("textarea");
+        if (!a) {
+          a = el("textarea");
+          a.setAttribute("aria-label", D.labels.copyThis);
+          s.after(a);
+        }
+        a.value = t;
+        a.select();
+        s.textContent = D.labels.copyThis;
+      }
+    };
+    const btn = (x, f, go) => {
+      const b = el("button", go ? "go" : "", x);
+      b.type = "button";
+      b.onclick = f;
+      return b;
+    };
+    const L = D.labels;
+    let k = "new";
+    $("#h").textContent = L.heading;
+    const draw = () => {
+      const v = D[k];
+      $("#ti").textContent = v.title;
+      $("#len").textContent = v.title.length + " / 140";
+      $("#tags").replaceChildren(
+        ...v.tags.map((t) => {
+          const e = el("span", "t", t.t);
+          e.append(el("b", "", n(t.s)));
+          return e;
+        })
+      );
+      $("#cnt").textContent = v.tags.length + " / 13 · " + L.figure + " · " + L.none;
+      $("#sw").replaceChildren(
+        ...["now", "new"].map((x) => {
+          const b = btn(L[x], () => {
+            k = x;
+            draw();
+          });
+          b.setAttribute("aria-pressed", x === k);
+          return b;
+        })
+      );
+    };
+    draw();
+    const tg = () => D.new.tags.map((t) => t.t).join(", ");
+    $("#act").append(
+      btn(L.use, () => send(L.use + ".\n" + D.new.title + "\n" + tg()), 1),
+      btn(L.copyTitle, () => send(D.new.title, 1)),
+      btn(L.copyTags, () => send(tg(), 1))
+    );
+    $("#say").textContent = D.labels.note;
+  }
+</script>

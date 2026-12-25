@@ -14,6 +14,10 @@ Improve the search content of an Etsy listing, one clear step at a time. Paste a
 - "Write a new title and 13 tags for this listing. Show the keyword data you used."
 - "Rewrite this description for Etsy search. Keep every size and care detail."
 
+## The window in the chat
+
+Your title and tags now and suggested, with the search figure for each tag. It appears where the app can show an artifact or an inline visual; elsewhere you get a normal table. The window itself changes nothing. Its button hands your choice back to the chat.
+
 ## What it changes
 
 Checks and drafts change nothing on Etsy. After you approve the exact text, Claude can send the title, tags or description to that one Etsy listing and then reads it back.
@@ -30,7 +34,7 @@ This plugin is part of the MakeBox app and uses the same account as the MakeBox 
 
 ## Data
 
-Claude sends MakeBox the request it needs: a listing ID, the keywords to look up, or the text you approved. MakeBox reads and updates Etsy with the permission you gave when you connected your shop. When it reads or updates a listing from your connected shop, it also keeps a copy in your MakeBox account. The plugin contains no scripts, hooks or keys. See the [privacy policy](https://makebox.ai/privacy) and [terms](https://makebox.ai/terms).
+Claude sends MakeBox the request it needs: a listing ID, the keywords to look up, or the text you approved. MakeBox reads and updates Etsy with the permission you gave when you connected your shop. When it reads or updates a listing from your connected shop, it also keeps a copy in your MakeBox account. The plugin contains no scripts that run on your computer, no hooks and no keys. The window is one HTML page with no outside requests. See the [privacy policy](https://makebox.ai/privacy) and [terms](https://makebox.ai/terms).
 
 ## Good to know
 
